@@ -68,7 +68,7 @@ CoreScribe 是面向嵌入式开发者的开源 CoreXY 绘图仪项目，以「�
 
 - 调试工具：ST-Link V2、串口调试助手
 
-- 机械设计：SolidWorks 2023及以上版本
+- 机械设计：SolidWorks 2025及以上版本
 
 ## 🧩 硬件设计（PCB & 机械结构）
 
